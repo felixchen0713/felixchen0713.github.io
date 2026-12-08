@@ -6,14 +6,12 @@
         <p class="affiliation">Computer Science · Duke University</p>
         <h1 id="profile-title">Xiaoxing Chen</h1>
       </div>
-      <p class="lead">I’m a master’s student studying the security of AI agents. My work asks what a browser agent should be allowed to share across websites, and how a team of agents can reach a reliable decision when one member gives a misleading answer.</p>
+      <p class="lead">I’m a computer science master’s student at Duke and a research assistant working with Prof. Neil Gong. I study how browser agents handle information across websites and how teams of AI agents make decisions when one member gives a misleading answer.</p>
       <div class="profile-links" aria-label="Profile and contact links">
         <a href="{{ "images/Resume.pdf" | relURL }}">CV (PDF)</a>
-        {{ range site.Params.socialIcons }}
-          {{ if eq .name "email" }}<a href="{{ .url | safeURL }}">Email</a>{{ end }}
-          {{ if eq .name "github" }}<a href="{{ .url }}">GitHub</a>{{ end }}
-          {{ if eq .name "linkedin" }}<a href="{{ .url }}">LinkedIn</a>{{ end }}
-        {{ end }}
+        <span class="contact-icons"><a class="contact-icon" href="https://github.com/felixchen0713" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="21" height="21"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.09c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.16a10.8 10.8 0 0 1 5.62 0c2.15-1.46 3.09-1.16 3.09-1.16.62 1.55.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.04.76 2.09v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a>
+<a class="contact-icon" href="https://www.linkedin.com/in/xiaoxing-chen-8448b7263/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="21" height="21"><rect width="22" height="22" x="1" y="1" rx="3" fill="currentColor"/><path fill="var(--paper)" d="M5 9h3.1v10H5zm1.55-4.9a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM10 9h3v1.4h.04A3.3 3.3 0 0 1 16 8.75c3.18 0 3.77 2.09 3.77 4.81V19h-3.12v-4.82c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.85 1.25-1.85 2.54V19H10z"/></svg></a>
+<a class="contact-icon" href="mailto:felixchen713@gmail.com" aria-label="Email Xiaoxing Chen" title="felixchen713@gmail.com"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="21" height="21"><g stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3.5 6.5 7.3 5.8a2 2 0 0 0 2.4 0l7.3-5.8"/></g></svg></a></span>
         <a href="{{ "about/" | relURL }}">About me</a>
       </div>
     </div>
@@ -21,6 +19,7 @@
       <img src="{{ site.Params.profileMode.imageUrl | relURL }}" alt="Portrait of Xiaoxing Chen" width="546" height="818" fetchpriority="high" style="height:auto; aspect-ratio:4/5">
     </figure>
   </section>
+
 
   <section class="work-section" aria-labelledby="papers-title">
     <header>
@@ -52,6 +51,7 @@
       </div>
     </article>
   </section>
+
 
   <div class="experience-grid">
     <section aria-labelledby="project-title">
