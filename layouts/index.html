@@ -1,0 +1,71 @@
+{{ define "main" }}
+<div class="academic-home">
+  <section class="academic-intro" aria-labelledby="profile-title">
+    <div class="intro-copy">
+      <div class="identity">
+        <p class="affiliation">Computer Science · Duke University</p>
+        <h1 id="profile-title">Xiaoxing Chen</h1>
+      </div>
+      <p class="lead">I’m a master’s student studying the security of AI agents. My work asks what a browser agent should be allowed to share across websites, and how a team of agents can reach a reliable decision when one member gives a misleading answer.</p>
+      <div class="profile-links" aria-label="Profile and contact links">
+        <a href="{{ "images/Resume.pdf" | relURL }}">CV (PDF)</a>
+        {{ range site.Params.socialIcons }}
+          {{ if eq .name "email" }}<a href="{{ .url | safeURL }}">Email</a>{{ end }}
+          {{ if eq .name "github" }}<a href="{{ .url }}">GitHub</a>{{ end }}
+          {{ if eq .name "linkedin" }}<a href="{{ .url }}">LinkedIn</a>{{ end }}
+        {{ end }}
+        <a href="{{ "about/" | relURL }}">About me</a>
+      </div>
+    </div>
+    <figure class="portrait-frame">
+      <img src="{{ site.Params.profileMode.imageUrl | relURL }}" alt="Portrait of Xiaoxing Chen" width="546" height="818" fetchpriority="high" style="height:auto; aspect-ratio:4/5">
+    </figure>
+  </section>
+
+  <section class="work-section" aria-labelledby="papers-title">
+    <header>
+      <h2 id="papers-title">Publications</h2>
+      <a class="section-link" href="{{ "publications/" | relURL }}">Full publication list</a>
+    </header>
+    <article class="paper-entry">
+      <p class="paper-date">2024</p>
+      <div>
+        <h3><a href="https://www.scitepress.org/Papers/2024/129251/129251.pdf">Investigation on the Self-Improving Algorithm of TikTok Based on Extensive User Interactions</a></h3>
+        <p class="byline"><strong>Xiaoxing Chen</strong></p>
+        <div class="work-links"><span>SCITEPRESS</span><a href="https://www.scitepress.org/Papers/2024/129251/129251.pdf">Paper (PDF)</a></div>
+      </div>
+    </article>
+    <article class="paper-entry">
+      <p class="paper-date">2026</p>
+      <div>
+        <h3><a href="https://arxiv.org/pdf/2606.14027">Same-Origin Policy for Agentic Browsers</a></h3>
+        <p class="byline">Xilong Wang, <strong>Xiaoxing Chen</strong>, Patrick Li, Dawn Song, Neil Gong</p>
+        <div class="work-links"><span>arXiv preprint</span><a href="https://arxiv.org/pdf/2606.14027">Paper (PDF)</a><a href="https://github.com/wxl-lxw/BrowserOS-SOPGuard">Code</a></div>
+      </div>
+    </article>
+    <article class="paper-entry">
+      <p class="paper-date">2026</p>
+      <div>
+        <h3><a href="https://arxiv.org/pdf/2611.17883">Securing Multi-Agent Systems by Design</a></h3>
+        <p class="byline">Xilong Wang, <strong>Xiaoxing Chen</strong>, Neil Gong</p>
+        <div class="work-links"><span>arXiv preprint</span><a href="https://arxiv.org/pdf/2611.17883">Paper (PDF)</a></div>
+      </div>
+    </article>
+  </section>
+
+  <div class="experience-grid">
+    <section aria-labelledby="project-title">
+      <h2 id="project-title">Projects</h2>
+      <article><h3><a href="{{ "projects/flight-delay-weather/" | relURL }}">Flight Delay Prediction with Weather Data</a></h3><p>Matching three years of U.S. flight records with hourly weather observations to study departure delays.</p></article>
+      <article><h3><a href="{{ "projects/codeoh/" | relURL }}">CodeOH</a></h3><p>A browser-based code editor. I worked on the frontend, file management, and AI-assisted editing.</p></article>
+      <a class="section-link" href="{{ "projects/" | relURL }}">All projects</a>
+    </section>
+    <section aria-labelledby="teaching-title">
+      <h2 id="teaching-title">Teaching</h2>
+      <article><h3>Graph Analysis with Matrix Computation</h3><p>Graduate teaching assistant · Duke University</p></article>
+      <article><h3>Numerical Analysis</h3><p>Graduate teaching assistant · Duke University</p></article>
+      <a class="section-link" href="{{ "teaching/" | relURL }}">Teaching details</a>
+    </section>
+  </div>
+</div>
+{{ end }}
