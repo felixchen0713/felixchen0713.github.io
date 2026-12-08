@@ -2,11 +2,14 @@ baseURL: "https://xiaoxingchen.me/"
 title: Xiaoxing Chen
 theme: [hugo-PaperMod]
 
+
 enableRobotsTXT: true
 enableEmoji: true
 
+
 pagination:
   pagerSize: 5
+
 
 # ========== 菜单 ==========
 languages:
@@ -30,14 +33,13 @@ languages:
         - name: Teaching
           url: /teaching/
           weight: 5
-        - name: Page
-          url: /page/
-          weight: 6
+
 
 # ========== 首页 ==========
 params:
   defaultTheme: auto
   disableThemeToggle: false
+
 
   profileMode:
     enabled: true
@@ -56,8 +58,8 @@ params:
         url: /publications/      
       - name: Teaching
         url: /teaching/
-      - name: Page
-        url: /page/
+
+
 
 
   socialIcons:
@@ -68,11 +70,12 @@ params:
     - name: email
       url: "mailto:felixchen713@gmail.com"
 
+
 # ========== 隐藏 Blog ==========
 mainsections: []
+
 
 markup:
   goldmark:
     renderer:
       unsafe: true
-
